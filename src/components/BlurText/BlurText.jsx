@@ -1,5 +1,5 @@
 'use client'
-import { motion as Motion } from 'motion/react';
+import { motion } from 'motion/react';
 import { useEffect, useRef, useState, useMemo } from 'react';
 
 const buildKeyframes = (from, steps) => {
@@ -46,6 +46,7 @@ const BlurText = ({
     );
     observer.observe(ref.current);
     return () => observer.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [threshold, rootMargin]);
 
   const defaultFrom = useMemo(
@@ -94,7 +95,7 @@ const BlurText = ({
         (spanTransition).ease = easing;
 
         return (
-          <Motion.span
+          <motion.span
             className="inline-block will-change-[transform,filter,opacity]"
             key={index}
             initial={fromSnapshot}
@@ -106,7 +107,7 @@ const BlurText = ({
           >
             {segment === ' ' ? '\u00A0' : segment}
             {animateBy === 'words' && index < elements.length - 1 && '\u00A0'}
-          </Motion.span>
+          </motion.span>
         );
       })}
     </p>

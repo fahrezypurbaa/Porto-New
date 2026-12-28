@@ -1,7 +1,7 @@
 "use client";
 
 import {
-  motion as Motion,
+  motion,
   useMotionValue,
   useSpring,
   useTransform,
@@ -46,7 +46,7 @@ function DockItem({
   const size = useSpring(targetSize, spring);
 
   return (
-    <Motion.div
+    <motion.div
       ref={ref}
       style={{
         width: size,
@@ -66,7 +66,7 @@ function DockItem({
       {Children.map(children, (child) =>
         cloneElement(child, { isHovered })
       )}
-    </Motion.div>
+    </motion.div>
   );
 }
 
@@ -84,7 +84,7 @@ function DockLabel({ children, className = "", ...rest }) {
   return (
     <AnimatePresence>
       {isVisible && (
-        <Motion.div
+        <motion.div
           initial={{ opacity: 0, y: 0 }}
           animate={{ opacity: 1, y: -10 }}
           exit={{ opacity: 0, y: 0 }}
@@ -97,7 +97,7 @@ function DockLabel({ children, className = "", ...rest }) {
           }}
         >
           {children}
-        </Motion.div>
+        </motion.div>
       )}
     </AnimatePresence>
   );
@@ -120,8 +120,8 @@ export default function Dock({
   const isHovered = useMotionValue(0);
 
   return (
-    <Motion.div className="dock-outer" style={{ overflow: "visible" }}>
-      <Motion.div
+    <motion.div className="dock-outer" style={{ overflow: "visible" }}>
+      <motion.div
         onMouseMove={({ pageX }) => {
           isHovered.set(1);
           mouseX.set(pageX);
@@ -152,7 +152,7 @@ export default function Dock({
             <DockLabel>{item.label}</DockLabel>
           </DockItem>
         ))}
-      </Motion.div>
-    </Motion.div>
+      </motion.div>
+    </motion.div>
   );
 }
