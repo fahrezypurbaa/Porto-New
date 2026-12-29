@@ -120,6 +120,9 @@ import Proyek4 from "/assets/proyek/proyek4.jpg";
 import Proyek5 from "/assets/proyek/proyek5.jpg";
 import Proyek6 from "/assets/proyek/proyek6.jpg";
 
+import PawartaImage from "/assets/proyek/pawarta.webp";
+import RamuImage from "/assets/proyek/ramu.webp";
+
 export const listProyek = [
   {
     id: 1,
@@ -200,5 +203,29 @@ export const listProyek = [
     gradient: "linear-gradient(145deg,#8B6B3D,#000)",
     url: "https://github.com/fahrezypurbaa/rfurniture",
     dad: "600",
+  },
+  {
+    id: 7,
+    image: PawartaImage,
+    title: "Pawarta - Rilis.id",
+    subtitle: "Citizen journalism feature integrated into an existing Laravel platform.",
+    fullDescription: "Developed Pawarta for article submission and editorial review, integrating application logic and MySQL database changes into the existing Laravel codebase. Submitted pull requests to staging for review by the engineering team.",
+    borderColor: "#8B6B3D",
+    gradient: "linear-gradient(145deg,#8B6B3D,#000)",
+    url: "https://rilis.id/",
+    linkLabel: "Visit Rilis.id",
+    dad: "700",
+  },
+  {
+    id: 8,
+    image: RamuImage,
+    title: "Ramu Energi",
+    subtitle: "Corporate website for a solar energy solutions company, built with Next.js.",
+    fullDescription: "Developed the Ramu Energi corporate website from scratch using Next.js, from initial development through deployment in November 2026.",
+    borderColor: "#8B6B3D",
+    gradient: "linear-gradient(145deg,#8B6B3D,#000)",
+    url: "https://ramuenergi.com/",
+    linkLabel: "Visit Website",
+    dad: "800",
   },
 ];
