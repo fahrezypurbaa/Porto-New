@@ -389,7 +389,7 @@ function App() {
                   <p className="text-[#ffff] text-sm uppercase tracking-wider">
                     Location
                   </p>
-                  <p className="mt-1 text-[#D4A373]">Yogyakarta, Indonesia</p>
+                  <p className="mt-1 text-[#D4A373]">Jakarta, Indonesia</p>
                 </div>
               </div>
             </div>
